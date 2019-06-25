@@ -1,1 +1,1 @@
-Welcome to the core wiki!
+Welcome to the Aeridya wiki!
